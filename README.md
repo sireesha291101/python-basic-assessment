@@ -34,3 +34,4 @@ scope of variables
 global variable
 local variable
 
+Lamguage : Python
